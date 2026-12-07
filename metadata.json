@@ -1,0 +1,6 @@
+{
+  "name": "MarketPulse Desk — 미국·한국 증시 브리핑 대시보드",
+  "description": "S&P 500, 나스닥, 필라델피아 반도체지수, 주요 빅테크 종가와 미국·한국 증시 뉴스, 금리 방향성 및 거시경제 리스크를 한눈에 확인하는 실시간 금융 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
